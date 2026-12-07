@@ -1,0 +1,29 @@
+[*]
+[*] GTKWave Analyzer v3.3.100 (w)1999-2019 BSI
+[*] Mon Dec 07 17:28:53 2026
+[*]
+[dumpfile] "C:\verilog\1_logic_gates\logic_gates.vcd"
+[dumpfile_mtime] "Mon Dec 07 17:05:44 2026"
+[dumpfile_size] 858
+[savefile] "C:\verilog\1_logic_gates\logic_gates.gtkw"
+[timestart] 0
+[size] 1536 841
+[pos] -61 -61
+*-13.000000 40000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[sst_width] 197
+[signals_width] 78
+[sst_expanded] 1
+[sst_vpaned_height] 238
+@28
+testbench.A
+testbench.B
+testbench.y_and
+testbench.y_nand
+testbench.y_nor
+testbench.y_not
+testbench.y_or
+testbench.y_xnor
+@29
+testbench.y_xor
+[pattern_trace] 1
+[pattern_trace] 0

@@ -1,0 +1,14 @@
+# Compiled simulation files
+*.out
+*.vvp
+
+# Waveform files
+*.vcd
+*.fst
+
+# Temporary files
+*.log
+*.tmp
+
+# VS Code settings
+.vscode/
