@@ -6,8 +6,10 @@ A collection of digital circuit designs, testbenches and RTL projects developed 
 
 - Develop a strong understanding of Verilog HDL.
 - Design combinational and sequential circuits.
-- Learn RTL design and hardware verification.
+- Learn RTL design and hierarchical modelling.
+- Develop automated hardware verification techniques.
 - Develop independent hardware design and debugging skills.
+- Build progressively complex digital systems using reusable modules.
 
 ## Tools Used
 
@@ -19,6 +21,8 @@ A collection of digital circuit designs, testbenches and RTL projects developed 
 ## Implemented Designs
 
 ### 01. Logic Gates
+
+**Directory:** `1_logic_gates/`
 
 Implementation of seven fundamental logic gates:
 
@@ -36,24 +40,53 @@ All seven gates are implemented using three modelling styles:
 - Dataflow modelling
 - Behavioural modelling
 
-The designs have been simulated and verified for all four binary input combinations.
+The designs have been simulated and verified for all four binary input combinations using Icarus Verilog and GTKWave.
 
-## Upcoming Designs
+### 02. Half Adder
 
-- Half Adder
-- Full Adder
-- Ripple Carry Adder
-- Subtractor
-- Multiplexer
-- Arithmetic Logic Unit (ALU)
-- Counters and Registers
-- Finite State Machines
-- UART
-- Simple Processor
+**Directory:** `2_half_adder/`
+
+Implementation of a half adder using dataflow modelling.
+
+**Verification methods:**
+
+- Conventional testbench with manual input generation.
+- Waveform verification using GTKWave.
+- Self-checking testbench using conditional statements.
+- Loop-based self-checking testbench with automatic expected-output calculation.
+
+**Concepts covered:**
+
+- Concatenation and bit-width handling.
+- Logical and bitwise operators.
+- Conditional statements.
+- For loops.
+- Case equality operators.
+- Automated functional verification.
+
+All four binary input combinations have been successfully verified.
+
+## Project Roadmap
+
+| No. | Project | Status |
+| --- | --- | --- |
+| 01 | Logic Gates | Completed |
+| 02 | Half Adder | Completed |
+
+
+## Verification Approach
+
+Each design is verified using appropriate simulation and testing techniques, including:
+
+- Exhaustive input testing for small combinational circuits.
+- Waveform analysis using GTKWave.
+- Self-checking testbenches.
+- Automated input generation using loops.
+- Comparison of actual and expected outputs.
 
 ## References
 
-- Verilog HDL — Samir Palnitkar
-- Digital Design — M. Morris Mano and Michael D. Ciletti
+- *Verilog HDL: A Guide to Digital Design and Synthesis* — Samir Palnitkar
+- *Digital Design* — M. Morris Mano and Michael D. Ciletti
 
-This repository will be updated as I progress through digital hardware design and Verilog projects.
+This repository is continuously updated as I progress through Verilog HDL, RTL design, digital hardware architecture and functional verification.
