@@ -1,0 +1,34 @@
+[*]
+[*] GTKWave Analyzer v3.3.100 (w)1999-2019 BSI
+[*] Thu Dec 17 17:01:35 2026
+[*]
+[dumpfile] "C:\verilog\5_adder_subtractor\adder_subtractor.vcd"
+[dumpfile_mtime] "Thu Dec 17 16:59:33 2026"
+[dumpfile_size] 87160
+[savefile] "C:\verilog\5_adder_subtractor\adder_subtractor.gtkw"
+[timestart] 568420
+[size] 1536 841
+[pos] -139 -139
+*-13.000000 570910 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] tb_adder_subtractor.
+[sst_width] 197
+[signals_width] 134
+[sst_expanded] 1
+[sst_vpaned_height] 238
+@22
+tb_adder_subtractor.A[3:0]
+tb_adder_subtractor.B[3:0]
+@28
+tb_adder_subtractor.Cout
+@22
+tb_adder_subtractor.Result[3:0]
+tb_adder_subtractor.expected[4:0]
+@420
+tb_adder_subtractor.fail_count
+tb_adder_subtractor.i
+@28
+tb_adder_subtractor.k
+@421
+tb_adder_subtractor.pass_count
+[pattern_trace] 1
+[pattern_trace] 0
