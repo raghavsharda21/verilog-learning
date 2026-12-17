@@ -66,27 +66,10 @@ Implementation of a half adder using dataflow modelling.
 
 All four binary input combinations have been successfully verified.
 
-## Project Roadmap
+### 03. Full Adder
 
-| No. | Project | Status |
-| --- | --- | --- |
-| 01 | Logic Gates | Completed |
-| 02 | Half Adder | Completed |
+**Directory:** `3_full_adder/`
 
+Implementation of a full adder using hierarchical modelling by connecting two reusable half-adder modules and an OR gate.
 
-## Verification Approach
-
-Each design is verified using appropriate simulation and testing techniques, including:
-
-- Exhaustive input testing for small combinational circuits.
-- Waveform analysis using GTKWave.
-- Self-checking testbenches.
-- Automated input generation using loops.
-- Comparison of actual and expected outputs.
-
-## References
-
-- *Verilog HDL: A Guide to Digital Design and Synthesis* — Samir Palnitkar
-- *Digital Design* — M. Morris Mano and Michael D. Ciletti
-
-This repository is continuously updated as I progress through Verilog HDL, RTL design, digital hardware architecture and functional verification.
+**Design approach
