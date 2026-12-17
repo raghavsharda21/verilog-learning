@@ -72,4 +72,54 @@ All four binary input combinations have been successfully verified.
 
 Implementation of a full adder using hierarchical modelling by connecting two reusable half-adder modules and an OR gate.
 
-**Design approach
+**Design approach:**
+
+- First half adder adds the two primary inputs.
+- Second half adder adds the intermediate sum and carry-in.
+- An OR gate combines the intermediate carry signals to produce the final carry-out.
+
+**Concepts covered:**
+
+- Hierarchical and structural modelling.
+- Multiple module instantiation.
+- Named port mapping.
+- Internal wire connections.
+- Module reusability.
+- Compilation of dependent modules across directories.
+- Combining structural and gate-level modelling.
+
+**Verification methods:**
+
+- Loop-based self-checking testbench.
+- Automatic expected-output calculation.
+- Exhaustive testing of all eight binary input combinations.
+- Waveform analysis using GTKWave.
+
+All eight test cases passed successfully.
+
+## Project Roadmap
+
+| No. | Project | Status |
+| --- | --- | --- |
+| 01 | Logic Gates | Completed |
+| 02 | Half Adder | Completed |
+| 03 | Full Adder | Completed |
+| 04 | 4-bit Ripple Carry Adder | In Progress |
+
+## Verification Approach
+
+Each design is verified using appropriate simulation and testing techniques, including:
+
+- Exhaustive input testing for small combinational circuits.
+- Waveform analysis using GTKWave.
+- Self-checking testbenches.
+- Automated input generation using loops.
+- Comparison of actual and expected outputs.
+- Hierarchical design verification.
+
+## References
+
+- *Verilog HDL: A Guide to Digital Design and Synthesis* — Samir Palnitkar
+- *Digital Design* — M. Morris Mano and Michael D. Ciletti
+
+This repository is continuously updated as I progress through Verilog HDL, RTL design, digital hardware architecture and functional verification.
