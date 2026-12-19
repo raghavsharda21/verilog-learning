@@ -22,16 +22,15 @@ A collection of digital circuit designs, testbenches and RTL projects focused on
 
 **Directory:** `1_logic_gates/`
 
-- Implemented seven fundamental logic gates using gate-level, dataflow and behavioural modelling.
-- Verified all four binary input combinations for each modelling style.
+- Seven fundamental logic gates using gate-level, dataflow and behavioural modelling.
+- Exhaustive verification of all four binary input combinations.
 
 ### 02. Half Adder
 
 **Directory:** `2_half_adder/`
 
-- Implemented using dataflow modelling.
-- Developed conventional and loop-based self-checking testbenches.
-- Explored concatenation, bit widths and case equality.
+- Dataflow modelling and loop-based self-checking testbenches.
+- Concatenation, bit widths and case equality.
 - Verification: 4/4 test cases passed.
 
 ### 03. Full Adder
@@ -39,7 +38,7 @@ A collection of digital circuit designs, testbenches and RTL projects focused on
 **Directory:** `3_full_adder/`
 
 - Hierarchical design using two reusable half adders and an OR gate.
-- Explored module instantiation, named port mapping and internal signal connections.
+- Module instantiation, named port mapping and internal signal connections.
 - Verification: 8/8 test cases passed.
 
 ### 04. 4-bit Ripple Carry Adder
@@ -47,9 +46,26 @@ A collection of digital circuit designs, testbenches and RTL projects focused on
 **Directory:** `4_ripple_carry_adder/`
 
 - Structural design using four reusable full adders.
-- Explored multi-bit vectors, bit indexing and carry propagation.
-- Implemented automated pass/fail counting.
+- Multi-bit vectors, carry propagation and automated pass/fail counting.
 - Verification: 512/512 test cases passed.
+
+### 05. 4-bit Adder-Subtractor
+
+**Directory:** `5_adder_subtractor/`
+
+- Combined addition and subtraction using a reusable ripple carry adder.
+- Two's complement arithmetic, XOR-controlled operands and replication operator.
+- Exhaustive verification covering 512 input combinations.
+
+### 06. Multiplexers and Demultiplexer
+
+**Directory:** `6_mux_demux/`
+
+- 2:1, 4:1 and 8:1 multiplexers and 1:4 demultiplexer.
+- Dataflow, behavioural and structural modelling.
+- Variable bit indexing, case statements and default assignments.
+- Common self-checking testbench for multiple implementations.
+- Exhaustive functional verification.
 
 ## Project Roadmap
 
@@ -59,12 +75,16 @@ A collection of digital circuit designs, testbenches and RTL projects focused on
 | 02 | Half Adder | Completed |
 | 03 | Full Adder | Completed |
 | 04 | 4-bit Ripple Carry Adder | Completed |
+| 05 | 4-bit Adder-Subtractor | Completed |
+| 06 | Multiplexers and Demultiplexer | Completed |
+| 07 | Encoder and Priority Encoder | Upcoming |
 
 ## Verification Approach
 
 - Exhaustive binary input testing.
 - Loop-based self-checking testbenches.
-- Automatic expected-output calculation and error counting.
+- Independent expected-output calculation.
+- Automated pass/fail counting.
 - Waveform analysis using GTKWave.
 
 ## References
