@@ -1,0 +1,29 @@
+[*]
+[*] GTKWave Analyzer v3.3.100 (w)1999-2019 BSI
+[*] Sat Dec 19 05:28:40 2026
+[*]
+[dumpfile] "C:\verilog\6_mux_demux\mux_8to1.vcd"
+[dumpfile_mtime] "Sat Dec 19 05:27:13 2026"
+[dumpfile_size] 128046
+[savefile] "C:\verilog\6_mux_demux\mux_8to1.gtkw"
+[timestart] 0
+[size] 1536 841
+[pos] -165 -165
+*-16.000000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[sst_width] 197
+[signals_width] 110
+[sst_expanded] 1
+[sst_vpaned_height] 238
+@22
+tb_mux_8to1.I[7:0]
+@28
+tb_mux_8to1.Sel[2:0]
+tb_mux_8to1.expected
+@420
+tb_mux_8to1.fail_count
+tb_mux_8to1.i
+tb_mux_8to1.pass_count
+@29
+tb_mux_8to1.y_out
+[pattern_trace] 1
+[pattern_trace] 0
