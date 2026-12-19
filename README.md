@@ -61,11 +61,28 @@ A collection of digital circuit designs, testbenches and RTL projects focused on
 
 **Directory:** `6_mux_demux/`
 
-- 2:1, 4:1 and 8:1 multiplexers and 1:4 demultiplexer.
+- 2:1, 4:1 and 8:1 multiplexers and a 1:4 demultiplexer.
 - Dataflow, behavioural and structural modelling.
-- Variable bit indexing, case statements and default assignments.
+- Variable bit indexing, conditional operators and default assignments.
 - Common self-checking testbench for multiple implementations.
-- Exhaustive functional verification.
+
+### 07. Encoder and Priority Encoder
+
+**Directory:** `7_encoder/`
+
+- Implemented 4:2 binary and priority encoders.
+- One-hot encoding, priority logic and valid output signals.
+- Explored `case` and `casez` statements with wildcard matching.
+- Exhaustive verification of all 16 binary input combinations per design.
+
+### 08. Decoders
+
+**Directory:** `8_decoder/`
+
+- Implemented 2:4 and 3:8 decoders with active-high enable signals.
+- Behavioural and dataflow modelling.
+- Variable bit indexing, conditional and left shift operators.
+- Self-checking testbenches covering all 8 and 16 input combinations respectively.
 
 ## Project Roadmap
 
@@ -77,13 +94,16 @@ A collection of digital circuit designs, testbenches and RTL projects focused on
 | 04 | 4-bit Ripple Carry Adder | Completed |
 | 05 | 4-bit Adder-Subtractor | Completed |
 | 06 | Multiplexers and Demultiplexer | Completed |
-| 07 | Encoder and Priority Encoder | Upcoming |
+| 07 | Encoder and Priority Encoder | Completed |
+| 08 | Decoders | Completed |
+| 09 | Magnitude Comparator | Upcoming |
+| 10 | Parity Generator and Checker | Upcoming |
 
 ## Verification Approach
 
 - Exhaustive binary input testing.
 - Loop-based self-checking testbenches.
-- Independent expected-output calculation.
+- Independent expected-output calculation where applicable.
 - Automated pass/fail counting.
 - Waveform analysis using GTKWave.
 
