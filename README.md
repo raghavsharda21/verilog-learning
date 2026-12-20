@@ -84,6 +84,15 @@ A collection of digital circuit designs, testbenches and RTL projects focused on
 - Variable bit indexing, conditional and left shift operators.
 - Self-checking testbenches covering all 8 and 16 input combinations respectively.
 
+### 09. Parameterized Magnitude Comparator
+
+**Directory:** `9_comparator/`
+
+- Implemented a configurable-width unsigned magnitude comparator.
+- Explored relational operators and parameter overriding.
+- Developed a parameterized self-checking testbench.
+- Exhaustive verification for 4-bit and 8-bit configurations.
+
 ## Project Roadmap
 
 | No. | Project | Status |
@@ -96,7 +105,7 @@ A collection of digital circuit designs, testbenches and RTL projects focused on
 | 06 | Multiplexers and Demultiplexer | Completed |
 | 07 | Encoder and Priority Encoder | Completed |
 | 08 | Decoders | Completed |
-| 09 | Magnitude Comparator | Upcoming |
+| 09 | Magnitude Comparator | Completed |
 | 10 | Parity Generator and Checker | Upcoming |
 
 ## Verification Approach
