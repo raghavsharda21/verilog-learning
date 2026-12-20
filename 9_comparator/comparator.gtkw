@@ -1,0 +1,34 @@
+[*]
+[*] GTKWave Analyzer v3.3.100 (w)1999-2019 BSI
+[*] Sun Dec 20 10:13:31 2026
+[*]
+[dumpfile] "C:\verilog\9_comparator\comparator.vcd"
+[dumpfile_mtime] "Sun Dec 20 10:12:34 2026"
+[dumpfile_size] 14515
+[savefile] "C:\verilog\9_comparator\comparator.gtkw"
+[timestart] 0
+[size] 1000 600
+[pos] -1 -1
+*-20.000000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[sst_width] 197
+[signals_width] 134
+[sst_expanded] 1
+[sst_vpaned_height] 153
+@22
+tb_comparator.A[3:0]
+tb_comparator.B[3:0]
+@28
+tb_comparator.Eq
+tb_comparator.Gt
+tb_comparator.Lt
+@420
+tb_comparator.Width
+@28
+tb_comparator.expected[2:0]
+@420
+tb_comparator.fail_count
+tb_comparator.i
+@421
+tb_comparator.pass_count
+[pattern_trace] 1
+[pattern_trace] 0
