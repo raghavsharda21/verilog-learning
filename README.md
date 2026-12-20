@@ -7,7 +7,7 @@ A collection of digital circuit designs, testbenches and RTL projects focused on
 - Learn Verilog HDL, RTL design and hierarchical modelling.
 - Design combinational and sequential circuits.
 - Develop automated verification and debugging skills.
-- Build complex digital systems using reusable hardware modules.
+- Build scalable and reusable hardware modules.
 
 ## Tools Used
 
@@ -20,14 +20,14 @@ A collection of digital circuit designs, testbenches and RTL projects focused on
 
 ### 01. Logic Gates
 
-**Directory:** `1_logic_gates/`
+**Directory:** [01_logic_gates](./01_logic_gates/)
 
 - Seven fundamental logic gates using gate-level, dataflow and behavioural modelling.
 - Exhaustive verification of all four binary input combinations.
 
 ### 02. Half Adder
 
-**Directory:** `2_half_adder/`
+**Directory:** [02_half_adder](./02_half_adder/)
 
 - Dataflow modelling and loop-based self-checking testbenches.
 - Concatenation, bit widths and case equality.
@@ -35,7 +35,7 @@ A collection of digital circuit designs, testbenches and RTL projects focused on
 
 ### 03. Full Adder
 
-**Directory:** `3_full_adder/`
+**Directory:** [03_full_adder](./03_full_adder/)
 
 - Hierarchical design using two reusable half adders and an OR gate.
 - Module instantiation, named port mapping and internal signal connections.
@@ -43,7 +43,7 @@ A collection of digital circuit designs, testbenches and RTL projects focused on
 
 ### 04. 4-bit Ripple Carry Adder
 
-**Directory:** `4_ripple_carry_adder/`
+**Directory:** [04_ripple_carry_adder](./04_ripple_carry_adder/)
 
 - Structural design using four reusable full adders.
 - Multi-bit vectors, carry propagation and automated pass/fail counting.
@@ -51,7 +51,7 @@ A collection of digital circuit designs, testbenches and RTL projects focused on
 
 ### 05. 4-bit Adder-Subtractor
 
-**Directory:** `5_adder_subtractor/`
+**Directory:** [05_adder_subtractor](./05_adder_subtractor/)
 
 - Combined addition and subtraction using a reusable ripple carry adder.
 - Two's complement arithmetic, XOR-controlled operands and replication operator.
@@ -59,7 +59,7 @@ A collection of digital circuit designs, testbenches and RTL projects focused on
 
 ### 06. Multiplexers and Demultiplexer
 
-**Directory:** `6_mux_demux/`
+**Directory:** [06_mux_demux](./06_mux_demux/)
 
 - 2:1, 4:1 and 8:1 multiplexers and a 1:4 demultiplexer.
 - Dataflow, behavioural and structural modelling.
@@ -68,7 +68,7 @@ A collection of digital circuit designs, testbenches and RTL projects focused on
 
 ### 07. Encoder and Priority Encoder
 
-**Directory:** `7_encoder/`
+**Directory:** [07_encoder](./07_encoder/)
 
 - Implemented 4:2 binary and priority encoders.
 - One-hot encoding, priority logic and valid output signals.
@@ -77,21 +77,31 @@ A collection of digital circuit designs, testbenches and RTL projects focused on
 
 ### 08. Decoders
 
-**Directory:** `8_decoder/`
+**Directory:** [08_decoder](./08_decoder/)
 
 - Implemented 2:4 and 3:8 decoders with active-high enable signals.
 - Behavioural and dataflow modelling.
 - Variable bit indexing, conditional and left shift operators.
-- Self-checking testbenches covering all 8 and 16 input combinations respectively.
+- Self-checking verification of all 8 and 16 input combinations respectively.
 
 ### 09. Parameterized Magnitude Comparator
 
-**Directory:** `9_comparator/`
+**Directory:** [09_comparator](./09_comparator/)
 
-- Implemented a configurable-width unsigned magnitude comparator.
-- Explored relational operators and parameter overriding.
-- Developed a parameterized self-checking testbench.
-- Exhaustive verification for 4-bit and 8-bit configurations.
+- Configurable-width unsigned magnitude comparator.
+- Relational operators and parameter overriding.
+- Parameterized self-checking testbench.
+- Exhaustive verification of 4-bit and 8-bit configurations.
+
+### 10. Parity Generator and Checker
+
+**Directory:** [10_parity](./10_parity/)
+
+- Parameterized even and odd parity generation and checking.
+- Configurable parity mode using reduction XOR and XNOR operators.
+- Automated single-bit and double-bit error injection using nested loops.
+- Demonstrated the limitations of parity-based error detection.
+- Verification: 23,552/23,552 test cases passed for 8-bit data.
 
 ## Project Roadmap
 
@@ -100,25 +110,33 @@ A collection of digital circuit designs, testbenches and RTL projects focused on
 | 01 | Logic Gates | Completed |
 | 02 | Half Adder | Completed |
 | 03 | Full Adder | Completed |
-| 04 | 4-bit Ripple Carry Adder | Completed |
-| 05 | 4-bit Adder-Subtractor | Completed |
+| 04 | Ripple Carry Adder | Completed |
+| 05 | Adder-Subtractor | Completed |
 | 06 | Multiplexers and Demultiplexer | Completed |
 | 07 | Encoder and Priority Encoder | Completed |
 | 08 | Decoders | Completed |
-| 09 | Magnitude Comparator | Completed |
-| 10 | Parity Generator and Checker | Upcoming |
+| 09 | Parameterized Magnitude Comparator | Completed |
+| 10 | Parity Generator and Checker | Completed |
+| 11 | Binary and Gray Code Converter | Upcoming |
+| 12 | Carry Lookahead Adder | Upcoming |
+| 13 | Parameterized ALU | Upcoming |
 
 ## Verification Approach
 
-- Exhaustive binary input testing.
+- Exhaustive binary input testing for small combinational circuits.
 - Loop-based self-checking testbenches.
 - Independent expected-output calculation where applicable.
 - Automated pass/fail counting.
+- Parameterized verification across different bit widths.
+- Error injection and functional validation.
 - Waveform analysis using GTKWave.
 
-## References
+## Running Simulations
 
-- *Verilog HDL: A Guide to Digital Design and Synthesis* — Samir Palnitkar
-- *Digital Design* — M. Morris Mano and Michael D. Ciletti
+Example using the half adder:
 
-Continuously updated with new digital designs and RTL projects.
+```powershell
+cd 02_half_adder
+iverilog -o simulation.out half_adder.v tb_half_adder_loop.v
+vvp simulation.out
+gtkwave half_adder_loop.vcd
