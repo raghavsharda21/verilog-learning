@@ -1,0 +1,38 @@
+[*]
+[*] GTKWave Analyzer v3.3.100 (w)1999-2019 BSI
+[*] Sun Dec 20 17:34:34 2026
+[*]
+[dumpfile] "C:\verilog\10_parity\parity.vcd"
+[dumpfile_mtime] "Sun Dec 20 17:33:21 2026"
+[dumpfile_size] 1844575
+[savefile] "C:\verilog\10_parity\parity.gtkw"
+[timestart] 189537000
+[size] 1000 600
+[pos] -1 -1
+*-18.000000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[sst_width] 197
+[signals_width] 198
+[sst_expanded] 1
+[sst_vpaned_height] 153
+@22
+tb_parity.I[7:0]
+@28
+tb_parity.Mode
+@22
+tb_parity.error_mask[8:0]
+@28
+tb_parity.even_parity
+tb_parity.odd_parity
+tb_parity.Error
+@420
+tb_parity.Width
+tb_parity.i
+tb_parity.j
+tb_parity.k
+tb_parity.pass_count
+@22
+tb_parity.received_data[8:0]
+@23
+tb_parity.transmitted_data[8:0]
+[pattern_trace] 1
+[pattern_trace] 0
