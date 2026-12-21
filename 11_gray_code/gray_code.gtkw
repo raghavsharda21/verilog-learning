@@ -1,0 +1,31 @@
+[*]
+[*] GTKWave Analyzer v3.3.100 (w)1999-2019 BSI
+[*] Mon Dec 21 10:05:52 2026
+[*]
+[dumpfile] "C:\verilog\11_gray_code\gray_code.vcd"
+[dumpfile_mtime] "Mon Dec 21 10:04:54 2026"
+[dumpfile_size] 3339
+[savefile] "C:\verilog\11_gray_code\gray_code.gtkw"
+[timestart] 0
+[size] 1000 600
+[pos] -1 -1
+*-16.000000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[sst_width] 197
+[signals_width] 174
+[sst_expanded] 1
+[sst_vpaned_height] 153
+@22
+tb_gray_code.B[3:0]
+tb_gray_code.B[3:0]
+tb_gray_code.B_behavioural[3:0]
+tb_gray_code.B_generated[3:0]
+tb_gray_code.G[3:0]
+tb_gray_code.G_expected[3:0]
+@420
+tb_gray_code.Width
+tb_gray_code.fail_count
+tb_gray_code.i
+@421
+tb_gray_code.j
+[pattern_trace] 1
+[pattern_trace] 0
