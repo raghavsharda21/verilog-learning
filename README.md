@@ -103,6 +103,16 @@ A collection of digital circuit designs, testbenches and RTL projects focused on
 - Demonstrated the limitations of parity-based error detection.
 - Verification: 23,552/23,552 test cases passed for 8-bit data.
 
+### 11. Binary and Gray Code Converters
+
+**Directory:** `11_gray_code/`
+
+- Implemented parameterized Binary-to-Gray and Gray-to-Binary converters.
+- Implemented Gray-to-Binary conversion using both behavioural and generate-based modelling.
+- Explored bitwise XOR, shift operators, procedural loops, `generate`, `genvar` and parameter overriding.
+- Verified both implementations using a common self-checking testbench.
+- Exhaustive verification for 4-bit and 8-bit configurations (272/272 test cases passed).
+
 ## Project Roadmap
 
 | No. | Project | Status |
@@ -117,7 +127,7 @@ A collection of digital circuit designs, testbenches and RTL projects focused on
 | 08 | Decoders | Completed |
 | 09 | Parameterized Magnitude Comparator | Completed |
 | 10 | Parity Generator and Checker | Completed |
-| 11 | Binary and Gray Code Converter | Upcoming |
+| 11 | Binary and Gray Code Converter | Completed |
 | 12 | Carry Lookahead Adder | Upcoming |
 | 13 | Parameterized ALU | Upcoming |
 
