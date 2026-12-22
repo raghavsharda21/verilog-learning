@@ -113,6 +113,15 @@ A collection of digital circuit designs, testbenches and RTL projects focused on
 - Verified both implementations using a common self-checking testbench.
 - Exhaustive verification for 4-bit and 8-bit configurations (272/272 test cases passed).
 
+### 12. Carry Lookahead Adder
+
+**Directory:** `12_carry_lookahead_adder/`
+
+- Implemented a 4-bit Carry Lookahead Adder using dataflow modelling.
+- Explored carry generation, propagation and reduction AND operators.
+- Implemented expanded carry equations to eliminate intermediate carry dependencies.
+- Exhaustively verified all 512 input combinations using a self-checking testbench.
+
 ## Project Roadmap
 
 | No. | Project | Status |
@@ -128,7 +137,7 @@ A collection of digital circuit designs, testbenches and RTL projects focused on
 | 09 | Parameterized Magnitude Comparator | Completed |
 | 10 | Parity Generator and Checker | Completed |
 | 11 | Binary and Gray Code Converter | Completed |
-| 12 | Carry Lookahead Adder | Upcoming |
+| 12 | Carry Lookahead Adder | Completed |
 | 13 | Parameterized ALU | Upcoming |
 
 ## Verification Approach
