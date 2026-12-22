@@ -105,7 +105,7 @@ A collection of digital circuit designs, testbenches and RTL projects focused on
 
 ### 11. Binary and Gray Code Converters
 
-**Directory:** `11_gray_code/`
+**Directory:** [11_gray_code](./11_gray_code/)
 
 - Implemented parameterized Binary-to-Gray and Gray-to-Binary converters.
 - Implemented Gray-to-Binary conversion using both behavioural and generate-based modelling.
@@ -115,7 +115,7 @@ A collection of digital circuit designs, testbenches and RTL projects focused on
 
 ### 12. Carry Lookahead Adder
 
-**Directory:** `12_carry_lookahead_adder/`
+**Directory:** [12_carry_lookahead_adder](./12_carry_lookahead_adder/)
 
 - Implemented a 4-bit Carry Lookahead Adder using dataflow modelling.
 - Explored carry generation, propagation and reduction AND operators.
