@@ -150,7 +150,6 @@ A collection of digital circuit designs, testbenches and RTL projects focused on
 | 12 | Carry Lookahead Adder | Completed |
 | 13 | Arithmetic Logic Unit | Completed |
 | 14 | Flip-Flops | Upcoming |
-| 14 | Flip-Flops | Upcoming |
 | 15 | Parameterized Registers | Upcoming |
 | 16 | Shift Registers | Upcoming |
 | 17 | Synchronous Counters | Upcoming |
