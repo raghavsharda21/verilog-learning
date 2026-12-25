@@ -122,6 +122,16 @@ A collection of digital circuit designs, testbenches and RTL projects focused on
 - Implemented expanded carry equations to eliminate intermediate carry dependencies.
 - Exhaustively verified all 512 input combinations using a self-checking testbench.
 
+### 13. Parameterized Arithmetic Logic Unit (ALU)
+
+**Directory:** [13_alu](13_alu/)
+
+- Implemented a parameterized ALU supporting eight arithmetic, logical and shift operations.
+- Implemented Carry, Overflow, Negative and Zero status flags.
+- Explored signed arithmetic, sign extension, reduction operators and local parameters.
+- Developed a self-checking testbench with independent overflow and borrow verification.
+- Exhaustively verified all 524,288 input combinations for the 8-bit configuration.
+- 
 ## Project Roadmap
 
 | No. | Project | Status |
@@ -138,7 +148,8 @@ A collection of digital circuit designs, testbenches and RTL projects focused on
 | 10 | Parity Generator and Checker | Completed |
 | 11 | Binary and Gray Code Converter | Completed |
 | 12 | Carry Lookahead Adder | Completed |
-| 13 | Parameterized ALU | Upcoming |
+| 13 | Arithmetic Logic Unit | Completed |
+| 14 | Flip-Flops | Upcoming |
 
 ## Verification Approach
 
